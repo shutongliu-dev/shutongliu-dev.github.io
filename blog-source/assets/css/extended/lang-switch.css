@@ -1,0 +1,19 @@
+/* Language switch (layouts/partials/lang_switch.html): emphasise the current language, mute the others. */
+.lang-switch .lang-switch-item + .lang-switch-item::before {
+    content: "/";
+    margin-inline: 0 3px;
+    color: var(--secondary);
+}
+
+.lang-switch a.active {
+    font-weight: 700;
+}
+
+.lang-switch a:not(.active) {
+    color: var(--secondary);
+}
+
+.lang-switch a:not(.active):hover,
+.lang-switch a:not(.active):focus-visible {
+    color: var(--primary);
+}

@@ -15,7 +15,10 @@
   </aside>
   <main class="vm-main">
     <header class="vm-hero">
-      {{ with .Params.kicker }}<div class="vm-kicker">{{ . }}</div>{{ end }}
+      <div class="vm-hero-bar">
+        {{ with .Params.kicker }}<div class="vm-kicker">{{ . }}</div>{{ end }}
+        {{ if gt (len site.Languages) 1 }}<ul class="vm-lang" aria-label="Language">{{ partial "lang_switch.html" . }}</ul>{{ end }}
+      </div>
       <h1>{{ .Title }}{{ with .Params.subtitle }}<br><span class="vm-title-subtitle">{{ . }}</span>{{ end }}</h1>
       {{ with .Params.authors }}<p class="vm-authors">{{ . }}</p>{{ end }}
       {{ with .Params.affiliation }}<p class="vm-affiliation">{{ . }}</p>{{ end }}
@@ -30,7 +33,7 @@
       </nav>
     {{ end }}
     <article class="vm-article">{{ .Content }}</article>
-    <footer class="vm-footer"><a href="{{ "blog/" | relURL }}">Back to Blog</a><span>·</span><span>{{ .Site.Title }}</span></footer>
+    <footer class="vm-footer"><a href="{{ site.Home.RelPermalink }}">Back to Blog</a><span>·</span><span>{{ .Site.Title }}</span></footer>
   </main>
   <script src="{{ "js/videomimic.js" | relURL }}" defer></script>
 </body>

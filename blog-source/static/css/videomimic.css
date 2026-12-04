@@ -18,6 +18,13 @@ a:hover, a:focus-visible { color:#000; }
 .vm-title-subtitle { font-size:.82em; font-weight:400; letter-spacing:-.02em; }
 .vm-kicker, .vm-article h2 { display:inline-block; background:#000; color:#fff; font-family:'Roboto Mono',monospace; }
 .vm-kicker { margin-bottom:20px; padding:6px 14px; font-size:14px; letter-spacing:.04em; }
+.vm-hero-bar { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 20px; margin-bottom:20px; }
+.vm-hero-bar .vm-kicker { margin-bottom:0; }
+.vm-lang { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:0; padding:0; list-style:none; font-family:'Roboto Mono',monospace; }
+.vm-lang a { display:inline-block; padding:5px 13px; border:1px solid #000; border-radius:4px; color:#222; font-size:14px; letter-spacing:.04em; text-decoration:none; transition:background .15s ease,color .15s ease; }
+.vm-lang a:hover, .vm-lang a:focus-visible { background:#222; color:#fff; }
+.vm-lang a.active { background:#000; color:#fff; }
+.vm-lang a:focus-visible { outline:2px solid #222; outline-offset:2px; }
 .vm-subtitle { margin:0 0 32px; max-width:920px; font-size:clamp(1.75rem,4vw,2.5rem); line-height:1.2; }
 .vm-authors, .vm-affiliation, .vm-date, .vm-links, .vm-caption, .vm-footer { font-family:'Roboto Mono',monospace; }
 .vm-authors { margin:0 0 4px; font-size:16px; line-height:1.6; }

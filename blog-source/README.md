@@ -99,6 +99,15 @@ git push origin main
         └── deploy.yml          # 自动部署
 ```
 
+## 多语言（CN / EN）
+
+博客是 Hugo 多语言站点：中文是默认语言，URL 保持不变；英文在 `/blog/en/` 下。
+
+- **给文章加英文版**：在同一目录下新建 `index.en.md`，front matter 与 `index.md` 保持一致（`layout`、`date` 等），正文写英文。Hugo 会自动把两个文件识别为互译。
+- **切换入口**：PaperMod 页面的页头和 `videomimic` 布局的右上角都有 CN / EN 切换。当前页面有译文时直接跳到译文，否则跳到对应语言的首页。
+- **站点级文案**（标题、描述、首页介绍、菜单）在 `hugo.yaml` 的 `languages.zh` / `languages.en` 下分别配置。英文菜单目前只有 Posts 和 Search；给 `series`、`tags`、`about` 补上 `*.en.md` 之后再在 `languages.en.menu` 里加。
+- **英文菜单的 `url` 不要带前导斜杠**（写 `posts/`，不写 `/posts/`）：baseURL 带子路径 `/blog/`，Hugo 0.146 会把 `/posts/` 解析成 `/en/posts/`。
+
 ## 数学公式
 
 已配置 KaTeX，直接在 Markdown 中使用：

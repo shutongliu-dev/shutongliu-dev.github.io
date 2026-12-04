@@ -1,0 +1,16 @@
+{{- /* One <li> per site language. Links to the translation of the current page, or to that language's home page when there is none. */ -}}
+{{- $page := . }}
+{{- range site.Languages }}
+{{- $current := eq $page.Lang .Lang }}
+{{- $target := $page.RelPermalink }}
+{{- if not $current }}
+{{- $target = "" }}
+{{- range where $page.Translations "Lang" .Lang }}{{ $target = .RelPermalink }}{{ end }}
+{{- if not $target }}
+{{- range where site.Home.Translations "Lang" .Lang }}{{ $target = .RelPermalink }}{{ end }}
+{{- end }}
+{{- end }}
+<li class="lang-switch-item">
+    <a href="{{ $target }}" hreflang="{{ .Lang }}" title="{{ .Params.languageAltTitle | default .LanguageName }}" aria-label="{{ .Params.languageAltTitle | default .LanguageName }}"{{ if $current }} class="active" aria-current="true"{{ end }}>{{ .LanguageName }}</a>
+</li>
+{{- end }}

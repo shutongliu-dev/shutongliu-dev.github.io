@@ -1,8 +1,73 @@
-baseURL: "https://landauros.github.io/blog/"
-languageCode: "zh-cn"
-defaultContentLanguage: "zh"
-title: "LLM Notes | 大模型学习笔记"
+baseURL: "https://shutongliu-dev.github.io/blog/"
 theme: "PaperMod"
+
+# Languages: zh is the default and keeps its existing URLs, en is served under /en/
+defaultContentLanguage: "zh"
+defaultContentLanguageInSubdir: false
+
+languages:
+  zh:
+    languageName: "CN" # label shown in the language switch
+    languageCode: "zh-cn"
+    weight: 1
+    title: "LLM Notes | 大模型学习笔记"
+    params:
+      languageAltTitle: "中文"
+      description: "大模型课程学习笔记 | 从Transformer到RLHF的原创技术分析"
+      homeInfoParams:
+        Title: "LLM Notes | 大模型学习笔记"
+        Content: >
+          北航大模型课程的学习笔记与原创分析。覆盖 Transformer 架构、预训练、RLHF/Alignment、
+          推理部署优化等核心主题。每篇文章力求从直觉到数学，把论文读透。
+    menu:
+      main:
+        - identifier: posts
+          name: "文章"
+          url: /posts/
+          weight: 10
+        - identifier: series
+          name: "系列"
+          url: /series/
+          weight: 20
+        - identifier: tags
+          name: "标签"
+          url: /tags/
+          weight: 30
+        - identifier: search
+          name: "搜索"
+          url: /search/
+          weight: 40
+        - identifier: about
+          name: "关于"
+          url: /about/
+          weight: 50
+
+  en:
+    languageName: "EN"
+    languageCode: "en-us"
+    weight: 2
+    title: "LLM Notes"
+    params:
+      languageAltTitle: "English"
+      description: "Study notes on large language models | Original technical analyses, from Transformers to RLHF"
+      homeInfoParams:
+        Title: "LLM Notes"
+        Content: >
+          Study notes and original analyses from the Beihang large-model course. Core topics include
+          Transformer architectures, pre-training, RLHF/alignment, and inference and deployment
+          optimization. Each post aims to go from intuition to the mathematics, and to read the papers closely.
+    # Only sections that have English content; add series/tags/about here once they get an index.en.md
+    # No leading slash in url: under a sub-path baseURL, "/posts/" resolves to /en/posts/ instead of /blog/en/posts/
+    menu:
+      main:
+        - identifier: posts
+          name: "Posts"
+          url: posts/
+          weight: 10
+        - identifier: search
+          name: "Search"
+          url: search/
+          weight: 40
 
 # Build
 enableRobotsTXT: true
@@ -25,9 +90,9 @@ taxonomies:
 params:
   env: production
   title: "LLM Notes"
-  description: "大模型课程学习笔记 | 从Transformer到RLHF的原创技术分析"
   keywords: [LLM, Transformer, RLHF, Deep Learning, SSM, Mamba]
   author: "Landau"
+  mainSections: [posts] # set explicitly: with few English pages, the "section with the most pages" default is a tie
   
   defaultTheme: auto  # auto switches between light/dark
   ShowReadingTime: true
@@ -41,13 +106,6 @@ params:
 
   # KaTeX math rendering
   math: true
-
-  # Home page
-  homeInfoParams:
-    Title: "LLM Notes | 大模型学习笔记"
-    Content: >
-      北航大模型课程的学习笔记与原创分析。覆盖 Transformer 架构、预训练、RLHF/Alignment、
-      推理部署优化等核心主题。每篇文章力求从直觉到数学，把论文读透。
 
   # Social icons on home page
   socialIcons:
@@ -77,30 +135,6 @@ params:
     threshold: 0.4
     minMatchCharLength: 0
     keys: ["title", "permalink", "summary", "content"]
-
-# Menu
-menu:
-  main:
-    - identifier: posts
-      name: "文章"
-      url: /posts/
-      weight: 10
-    - identifier: series
-      name: "系列"
-      url: /series/
-      weight: 20
-    - identifier: tags
-      name: "标签"
-      url: /tags/
-      weight: 30
-    - identifier: search
-      name: "搜索"
-      url: /search/
-      weight: 40
-    - identifier: about
-      name: "关于"
-      url: /about/
-      weight: 50
 
 # Output formats for search
 outputs:
