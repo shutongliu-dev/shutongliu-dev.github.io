@@ -2,45 +2,45 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posts on LLM Notes | 大模型学习笔记</title>
-    <link>https://landauros.github.io/blog/posts/</link>
+    <link>https://shutongliu-dev.github.io/blog/posts/</link>
     <description>Recent content in Posts on LLM Notes | 大模型学习笔记</description>
     <generator>Hugo</generator>
     <language>zh-cn</language>
     <lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://landauros.github.io/blog/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://shutongliu-dev.github.io/blog/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>LLM4Robotics</title>
-      <link>https://landauros.github.io/blog/posts/llm-robotics-agent-harness/</link>
+      <link>https://shutongliu-dev.github.io/blog/posts/llm-robotics-agent-harness/</link>
       <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://landauros.github.io/blog/posts/llm-robotics-agent-harness/</guid>
+      <guid>https://shutongliu-dev.github.io/blog/posts/llm-robotics-agent-harness/</guid>
       <description>从 LLM、Agent Harness 到 Robotics Harness，讨论具身任务中的后训练、Agentic-RL 与效率问题。</description>
     </item>
     <item>
       <title>图灵机纸带：把计算过程拉成一条可以亲眼看见的带子</title>
-      <link>https://landauros.github.io/blog/posts/04-turing-machine-tape/</link>
+      <link>https://shutongliu-dev.github.io/blog/posts/04-turing-machine-tape/</link>
       <pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://landauros.github.io/blog/posts/04-turing-machine-tape/</guid>
+      <guid>https://shutongliu-dev.github.io/blog/posts/04-turing-machine-tape/</guid>
       <description>通过一条可编辑纸带，交互式理解图灵机怎样读、写、移动，并在有限状态中完成计算。</description>
     </item>
     <item>
       <title>Attention 到底在做什么：从矩阵乘法到信息检索</title>
-      <link>https://landauros.github.io/blog/posts/01-attention-mechanism/</link>
+      <link>https://shutongliu-dev.github.io/blog/posts/01-attention-mechanism/</link>
       <pubDate>Sun, 22 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://landauros.github.io/blog/posts/01-attention-mechanism/</guid>
+      <guid>https://shutongliu-dev.github.io/blog/posts/01-attention-mechanism/</guid>
       <description>从信息检索的视角重新理解 Self-Attention 机制的设计动机和数学原理</description>
     </item>
     <item>
       <title>从 1965 年的分时系统到 2026 年的 LLM API：计算范式的轮回</title>
-      <link>https://landauros.github.io/blog/posts/03-mainframe-1960-llm-api/</link>
+      <link>https://shutongliu-dev.github.io/blog/posts/03-mainframe-1960-llm-api/</link>
       <pubDate>Sun, 22 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://landauros.github.io/blog/posts/03-mainframe-1960-llm-api/</guid>
+      <guid>https://shutongliu-dev.github.io/blog/posts/03-mainframe-1960-llm-api/</guid>
       <description>通过交互式 CRT 终端体验分时系统，再理解 LLM API 为什么像 2026 年的主机时代。</description>
     </item>
     <item>
       <title>大模型基本概念</title>
-      <link>https://landauros.github.io/blog/posts/02-llm-basic-concepts/</link>
+      <link>https://shutongliu-dev.github.io/blog/posts/02-llm-basic-concepts/</link>
       <pubDate>Sun, 22 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://landauros.github.io/blog/posts/02-llm-basic-concepts/</guid>
+      <guid>https://shutongliu-dev.github.io/blog/posts/02-llm-basic-concepts/</guid>
       <description>大语言模型基础知识入门</description>
     </item>
   </channel>
