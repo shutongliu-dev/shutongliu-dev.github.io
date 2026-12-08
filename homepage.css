@@ -48,7 +48,8 @@ h3 { margin: 0 0 .3rem; font-size: 1rem; line-height: 1.45; font-weight: 600; }
 .blog-media-agentic { background: linear-gradient(145deg, #2b315f, #557fbd); }
 .blog-meta { color: var(--muted); font-size: .8rem; letter-spacing: -.01em; white-space: nowrap; }
 
-.rldex-publication {
+.rldex-publication,
+.uvip-publication {
   grid-template-columns: 300px minmax(0, 1fr);
 }
 .paper-media { position: relative; overflow: hidden; }
@@ -83,7 +84,7 @@ footer p { margin-bottom: .4rem; }
  .profile { grid-template-columns: minmax(0, 1fr) 180px; gap: 1.5rem; }
  h1 { font-size: 1.75rem; }
  .publication, .blog-entry { grid-template-columns: 180px minmax(0, 1fr); gap: 1.25rem; }
- .rldex-publication { grid-template-columns: 230px minmax(0, 1fr); }
+ .rldex-publication, .uvip-publication { grid-template-columns: 230px minmax(0, 1fr); }
  .experience-entry { grid-template-columns: 48px 135px minmax(0, 1fr); gap: 1.25rem; }
  .institution-mark { width: 46px; height: 46px; }
 }
@@ -92,7 +93,7 @@ footer p { margin-bottom: .4rem; }
  .profile { grid-template-columns: minmax(0, 1fr); padding-top: 1.75rem; gap: 1.5rem; }
  .profile-photo { grid-row: 1; width: 130px; justify-self: center; }
  h1 { font-size: 1.875rem; }
- .publication, .satellite-publication, .blog-entry { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 1.25rem .75rem; margin-inline: -.75rem; }
+ .publication, .satellite-publication, .rldex-publication, .uvip-publication, .blog-entry { grid-template-columns: minmax(0, 1fr); gap: 1rem; padding: 1.25rem .75rem; margin-inline: -.75rem; }
  .paper-figure { max-width: 360px; margin-inline: auto; }
  .experience-entry { grid-template-columns: 44px minmax(0, 1fr); gap: .75rem; }
  .experience-entry .entry-date { grid-column: 2; }
